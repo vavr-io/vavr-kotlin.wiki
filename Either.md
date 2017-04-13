@@ -12,5 +12,6 @@ val invalid: Validation<Int, String> = left("your value still sucks").validation
 
 A Kotlin `Iterable` of `Either`s can be sequenced as follows:
 ```kotlin
-val eitherOfSeq: Either<List<Int>, Seq<String>> = listOf(left("still does"), right(1)).sequence() 
+val eitherOfSeq: Either<List<Int>, Seq<String>> = 
+    listOf(left("still does"), right(1)).sequence() 
 ```
