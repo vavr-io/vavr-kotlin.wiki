@@ -1,6 +1,6 @@
-# JΛVΛSLΛNG Kotlin
+# Vavr Kotlin
 
 NOTE:
 - the Kotlin `Iterable` is a type alias for the Java `Iterable` 
-- the JΛVΛSLΛNG super-class `Value` is a Java `Iterable`
-- ergo, _everything_ in JΛVΛSLΛNG is a Kotlin `Iterable`
+- the Vavr super-class `Value` is a Java `Iterable`
+- ergo, _everything_ in Vavr is a Kotlin `Iterable`
